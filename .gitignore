@@ -1,0 +1,4 @@
+# Run records contain the login log of your own camera
+runs/
+.venv/
+__pycache__/
